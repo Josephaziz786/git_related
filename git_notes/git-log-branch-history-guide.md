@@ -114,3 +114,17 @@ git log -n 5 --oneline
 | Jump to oldest commit | Press `G` |
 | Jump to newest commit | Press `g` or `gg` |
 
+--------------
+
+## Viewing Compact Recent Commit History (`git log --oneline -n`)
+
+```bash
+# Show the last 5 commits on one line each
+git log --oneline -n 5
+```
+
+* **High-Level Summary:** Prints a short, easy-to-scan list of your most recent commits (great for counting how many commits you want to squash).
+* **Word-by-Word Breakdown:**
+  * `git log`: Displays commit history.
+  * `--oneline`: Condenses each commit to a single line (short hash + commit message).
+  * `-n 5`: Limits output to the 5 newest commits.

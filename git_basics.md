@@ -19,3 +19,32 @@ Before we jump in, take a look at the pictorial representation for the different
 https://github.com/Josephaziz786/git_related/upload/main/git_related_images
 
 to paste an image from gallery use the above link,  this will upload the image in git_related_images folder. if you want to upload in another folder replace git_related_images folder with the one you want. 
+
+
+----12/25/2026-------
+
+## Deleting a File and Staging the Deletion (`git rm`)
+
+```bash
+# Delete the duplicate README.md inside git_notes/ and stage the deletion
+git rm git_notes/README.md
+```
+
+* **High-Level Summary:** Deletes a tracked file from your folder **and** automatically stages that deletion for your next commit.
+* **Word-by-Word Breakdown:**
+  * `git rm`: Git's remove command (deletes the file + runs `git add` on the deletion).
+  * `git_notes/README.md`: Path to the file to remove.
+
+---
+
+## Updating GitHub After Rewriting History (`git push --force-with-lease`)
+
+```bash
+# Safely update GitHub after squashing or amending already-pushed commits
+git push --force-with-lease
+```
+
+* **High-Level Summary:** Uploads your rewritten commit history to GitHub while protecting against accidentally overwriting someone else's newer commits.
+* **Word-by-Word Breakdown:**
+  * `git push`: Uploads local commits to the remote repo (`origin/main`).
+  * `--force-with-lease`: Safer alternative to `--force`—it only overwrites GitHub's history if no one else has pushed new commits since you last pulled. *(Use only on personal repos or your own feature branches.)*
