@@ -20,6 +20,10 @@ Central hub for my Git commands, Git Bash workflows, screenshots, and study guid
 * [Bash Scripting & Variables](git_notes/bash-scripting-and-variables.md)
 * [Bash Processes & Network](git_notes/bash-processes-and-network.md)
 
+## IntelliJ IDEA
+
+- [IntelliJ Shortcuts & Learnings](git_notes/intellij-shortcuts-and-learnings.md)
+
 ## PDFs & Visual Notes
 * [Git Interview Question Answer Set (PDF)](git_notes/Git%20interview%20Question%20Answer%20Set.pdf)
 * [git reset (PDF)](git_related_images/git%20reset.pdf)
